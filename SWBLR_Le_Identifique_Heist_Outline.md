@@ -3,11 +3,12 @@
 `#erreSWASH`
 
 **Script (source of truth):** [放蕩の点火.md](/Users/erreyonjs/Herd/houtou-no-tenka/放蕩の点火.md)  
-**Heist prose (Act VII):** [SWBLR_Le_Identifique_Heist_prose.md](/Users/erreyonjs/Documents/SWBLR/SWBLR_Le_Identifique_Heist_prose.md)  
+**Act VII scenes (script format):** [Le_Identifique_Scenes.md](/Users/erreyonjs/Herd/houtou-no-tenka/Le_Identifique_Scenes.md)  
+**Heist prose (legacy source):** [SWBLR_Le_Identifique_Heist_prose.md](/Users/erreyonjs/Documents/SWBLR/SWBLR_Le_Identifique_Heist_prose.md)  
 **Drafted through:** Act IV, Scene I — Gentile security-detail letter; letter burned  
 **Next to write:** Act IV, Scene II
 
-> ✅ in script · 🔲 not in script · ✅ prose = heist prose only (adapt to script)
+> ✅ in script · 🔲 not in script · ✅ Act VII scenes = script-format draft (merge later)
 
 **Name order (locked):** Family names in speaker labels / formal address; given names on first parenthetical (Japanese family–given) and Western self-intro.  
 Takahito / Saiguu · Hidetada / Masami · Ketsuteru / Aldrin · Kuramoto / Maseru  
@@ -34,7 +35,7 @@ Act III.3 gala line = **intent**, not same-week timing. Gala lands when Lé Iden
 
 1. **Act IV Scene II** — Gentile security detail; overhear Lé Identifique / safemaker; Shigenobu taken (closing beat)
 2. **Acts V–VI** — Long Season → Sae → desert / angel / Shigenobu reunion
-3. **Act VII** — adapt heist prose to script (`Nivera` in prose → **Sae**)
+3. **Act VII** — merge [Le_Identifique_Scenes.md](Le_Identifique_Scenes.md) into main script after IV.II–VI
 4. **Act VIII** — ~2yr skip; death (Miria + Makoto); frame collapse (Tetsuya framed)
 
 ---
@@ -64,8 +65,9 @@ Act III.3 gala line = **intent**, not same-week timing. Gala lands when Lé Iden
 | Blanc ↔ Ketsuteru meeting ordered | Act III.3 | Act IV.II; Act V.I; Act VII |
 | Gentile / Juste / Fontaine on-page | Act IV.I | Act IV.II (Gentile detail); Act 0 officials echo |
 | Security detail reward letter burned | Act IV.I | Act IV.II; Act V.I |
-| Backstop in safe | Act VII.2 (prose) | Act 0.1; Act VI.III |
-| Giga Kaihō / Mubō Dōchō | Act VII.4 (prose) | Act 0.1 |
+| Manual override in safe (forced by Sans) | Act VII.1–2 (scenes) | Act 0.1; Act VI.III |
+| Crown of Crowns = single “artifact” | Act VII.4–5 (scenes) | Act 0.1–0.2; Act VI.III |
+| Giga Kaihō / Mubō Dōchō | Act VII.4 (scenes) | Act 0.1 |
 | ~2 years infamous | Act VII.V | Act VIII.I |
 
 ---
@@ -245,50 +247,51 @@ Sacred. Ambiguous. Surrender → power → purpose.
 
 ### Scene III — Shigenobu Reunion 🔲
 
-- Lé Identifique truth; **backstop** forced by Sans; crown pressure
+- Lé Identifique truth; **manual override** forced by Sans; **Crown of Crowns** pressure
+- Integrity failsafe (force destroys contents); override is the only outsider path
 - Infiltration plan, servant cover, intel — feeds Act VII
 - Heist pipeline into Act VII
 
 ---
 
-## Act VII — LÉ IDENTIFIQUE ✅ prose · 🔲 script
+## Act VII — LÉ IDENTIFIQUE ✅ scenes · 🔲 merge
 
-Elegant tension. Climax. Adapt [heist prose](/Users/erreyonjs/Documents/SWBLR/SWBLR_Le_Identifique_Heist_prose.md) to script format.  
-**Prose → script note:** child flash named **Nivera** in prose → use **Sae** (script SoT).
+Elegant tension. Climax. Script-format draft: [Le_Identifique_Scenes.md](Le_Identifique_Scenes.md).  
+Legacy prose retained for reference only. Continuity locked: **Sae**, **manual override**, **Crown of Crowns**.
 
-### Scene I — Gala Infiltration ✅ prose
+### Scene I — Gala Infiltration ✅ scenes
 
-- Servant livery; tray; elite perma-ice banter (“civilized them” / took artisans)
+- Servant livery; tray; elite Perma-Ice banter (“civilized them” / took artisans)
 - Blanc toasts **Lé Identifique** — “finest Nitahnian craftsmanship… we secured”
 - “Where is my boy? Little **Auguste**…”; Maseru slips servant corridor
-- Internal: one shot; Sans forced the old man to put a **backstop**; *won't make up for all I've done*
+- Internal: one shot; Sans forced the old man to put a **manual override**; *won't make up for all I've done*
 
-### Scene II — Descent & Parallel Setup ✅ prose
+### Scene II — Descent & Parallel Setup ✅ scenes
 
-- Vault stairs / lockpick; *How do you face your daughter…*; Sae child flash
+- Vault stairs / lockpick; *How do you face your daughter…*; **Sae** child flash
 - Parallel: Blanc leaves party → nursery → scoops Auguste → study
-- Backstop mechanism **broken/bent** (matches Act 0); Maseru’s horror
+- Manual override **broken/bent** (matches Act 0); failsafe internal; Maseru’s horror
 - Guard: missing Nitahnian servant → vault; two boot columns converge
 
-### Scene III — Vault Threshold ✅ prose
+### Scene III — Vault Threshold ✅ scenes
 
 - Lé Identifique revealed; *craft more than locks… ice in their drinks*
 - *Five years watching them die in the Galash. Five years as their sword.*
 - Desert callback; *That's twice now I'm leaving her.*
 - Handshake memory (Blanc at gala) → practice-safe parallel in study
-- Blanc to Auguste: practice dial identical; “so called artist”; guards see vault open
+- Blanc to Auguste: practice dial identical; “so-called artist”; guards see vault open
 
-### Scene IV — Synchronization ✅ prose
+### Scene IV — Synchronization ✅ scenes
 
 - Dual hover: Maseru / Blanc; *I can never be peace for Sae…*; *I can no longer pretend*
 - **Giga Kaihō** (False-Self Release) → **Mubō Dōchō** (Reckless Synchronization)
 - Pupils black; sees through Blanc; Auguste in reflection; mirrored combination
-- Blanc: “What's built by Nitahnians belongs to Vides!” — Lé Identifique opens
+- Blanc: “What's built by Nitahnians belongs to Vides!” — safe opens on **Crown of Crowns**
 
-### Scene V — Escape & Legend ✅ prose
+### Scene V — Escape & Legend ✅ scenes
 
 - Sensory fracture: hearing / proprioception fail; shoulder + forearm wounds
-- Single Nitahnian artifact; window → roof → alley
+- **Crown of Crowns** in hand; window → roof → alley
 - Blanc fury: “No one can crack Lé Identifique!”
 - *As Maseru Kuramoto. The pirate.*
 - **Act ends:** infamy born — **~2 years** elapse before Act VIII
@@ -332,7 +335,7 @@ Mythic tragedy. Second time skip. Bookend Act 0. **Order: Death → Frame Collap
 | IV | II | 🔲 **NEXT** |
 | V | I–III | 🔲 |
 | VI | I–III | 🔲 |
-| VII | I–V | ✅ prose · 🔲 script |
+| VII | I–V | ✅ [Le_Identifique_Scenes.md](Le_Identifique_Scenes.md) · 🔲 merge |
 | VIII | I–II | 🔲 |
 
-*Synced to `放蕩の点火.md` through Act IV Scene I. Act VII beats from heist prose (adapt; Sae not Nivera). Structure: Act 0 + I–VIII.*
+*Synced to `放蕩の点火.md` through Act IV Scene I. Act VII in `Le_Identifique_Scenes.md` (Crown of Crowns; manual override; Sae). Structure: Act 0 + I–VIII.*
