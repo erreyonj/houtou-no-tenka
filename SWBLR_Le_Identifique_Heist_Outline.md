@@ -18,14 +18,16 @@ Formal record: `Kuramoto Maseru` · Narrative: `Maseru Kuramoto`
 
 ## Timeline
 
+**Calendar lock:** Lé Identifique heist = **Fall 1795**; Act VIII death ≈ **1797** (~2 years of piracy). Bestowal remains desert **1793** (Act VI). See [`SWBLR_Canon_Backstory.md`](/Users/erreyonjs/Documents/SWBLR/SWBLR_Canon_Backstory.md) §6.
+
 | Phase | Span | Acts |
 | --- | --- | --- |
 | Occupation → ice | Days–weeks | 0 bookend smashcut; I–III |
 | Same season after ice | Days–weeks | IV (return → Gentile detail → Shigenobu taken) |
 | Safe construction | Months | V.I (Long Season) |
-| Collapse → heist | Weeks | V.II–III, VI, VII |
-| Pirate infamy | ~2 years | Between VII.V and VIII.I |
-| Death + recorded lie | — | VIII |
+| Collapse → heist | Weeks → **Fall 1795** | V.II–III, VI, VII |
+| Pirate infamy | ~2 years (→ **1797**) | Between VII.V and VIII.I |
+| Death + recorded lie | **1797** | VIII |
 
 Act III.3 gala line = **intent**, not same-week timing. Gala lands when Lé Identifique exists.
 
@@ -294,7 +296,7 @@ Legacy prose retained for reference only. Continuity locked: **Sae**, **manual o
 - **Crown of Crowns** in hand; window → roof → alley
 - Blanc fury: “No one can crack Lé Identifique!”
 - *As Maseru Kuramoto. The pirate.*
-- **Act ends:** infamy born — **~2 years** elapse before Act VIII
+- **Act ends:** infamy born — **~2 years** elapse before Act VIII (heist **Fall 1795** → death **1797**)
 
 ---
 
@@ -304,7 +306,7 @@ Mythic tragedy. Second time skip. Bookend Act 0. **Order: Death → Frame Collap
 
 ### Scene I — Death 🔲
 
-- **~2 years** after heist — skip signaled (wanted posters, aging, legend, etc.)
+- **~2 years** after heist (**1797**) — skip signaled (wanted posters, aging, legend, etc.)
 - Maseru as infamous pirate — not the alley wounded man
 - Miria returns; betrays under Makoto’s blackmail (Act I–IV.I seeds pay off)
 - **Makoto / Shaman revealed** — first on-page appearance; blackmail architect
