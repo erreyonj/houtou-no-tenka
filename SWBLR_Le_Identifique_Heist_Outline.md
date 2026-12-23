@@ -5,8 +5,8 @@
 **Script (source of truth):** [放蕩の点火.md](/Users/erreyonjs/Herd/houtou-no-tenka/放蕩の点火.md)  
 **Act VII scenes (script format):** [Le_Identifique_Scenes.md](/Users/erreyonjs/Herd/houtou-no-tenka/Le_Identifique_Scenes.md)  
 **Heist prose (legacy source):** [SWBLR_Le_Identifique_Heist_prose.md](/Users/erreyonjs/Documents/SWBLR/SWBLR_Le_Identifique_Heist_prose.md)  
-**Drafted through:** Act IV, Scene I — Gentile security-detail letter; letter burned  
-**Next to write:** Act IV, Scene II
+**Drafted through:** Act V, Scene I — The Long Season; Maseru ships home  
+**Next to write:** Act V, Scene II
 
 > ✅ in script · 🔲 not in script · ✅ Act VII scenes = script-format draft (merge later)
 
@@ -20,20 +20,27 @@ Formal record: `Kuramoto Maseru` · Narrative: `Maseru Kuramoto`
 
 ## Timeline
 
-**Calendar lock:** Lé Identifique heist = **Fall 1795**; Act VIII death ≈ **1797** (~2 years of piracy). Bestowal remains desert **1793** (Act VI). See `[SWBLR_Canon_Backstory.md](/Users/erreyonjs/Documents/SWBLR/SWBLR_Canon_Backstory.md)` §6.
+**Calendar lock:** Expedition = **Sept 1792**; desert bestowal = **~May 1793** (Act VI); Lé Identifique heist = **June 1793** (the gala). See `[SWBLR_Canon_Backstory.md](/Users/erreyonjs/Documents/SWBLR/SWBLR_Canon_Backstory.md)` §6.
+
+**Prior presence:** Act 0.2 is a **return in force** after smaller deployments (“Last time, it was three ships”), not a first landing. Covers Maseru's multiple deployments, the 50th's two ice seasons, and “five years” in Act VII.
 
 
-| Phase                 | Span                  | Acts                                           |
-| --------------------- | --------------------- | ---------------------------------------------- |
-| Occupation → ice      | Days–weeks            | 0 bookend smashcut; I–III                      |
-| Same season after ice | Days–weeks            | IV (return → Gentile detail → Shigenobu taken) |
-| Safe construction     | Months                | V.I (Long Season)                              |
-| Collapse → heist      | Weeks → **Fall 1795** | V.II–III, VI, VII                              |
-| Pirate infamy         | ~2 years (→ **1797**) | Between VII.V and VIII.I                       |
-| Death + recorded lie  | **1797**              | VIII                                           |
+| When                | Event                                                                       | Acts            |
+| ------------------- | --------------------------------------------------------------------------- | --------------- |
+| ~Sept 1792          | Return in force → expedition; 127lbs                                        | 0.2; I–III; IV.I |
+| Late summer 1792    | Blanc gets the report; orders 50lbs + Ketsuteru meeting                     | IV.II           |
+| ~Oct–Nov 1792       | Gentile detail begins; Shigenobu taken; work on the safe starts (~Nov)      | IV.III          |
+| Nov 1792 – May 1793 | ~7 months on security / “reformation”; oppressive deadlines on the safe     | V.I             |
+| ~Feb 1793           | Top of next season: the additional 50lbs is due                             | V.I             |
+| ~End of March 1793  | Ice secured (Perma-Ice lasts long enough for the gala)                      | V.I             |
+| ~May 1793           | Maseru's moral collapse: home → leaves Sae → desert → **bestowal**          | V.II–III; VI    |
+| Late May 1793       | Safe finished (extra resources + brutal schedule explain the short build)   | V.I; VI.III     |
+| **June 1793**       | **Gala / heist**                                                            | VII             |
+| ~2 years            | Pirate infamy                                                               | VII.V → VIII.I  |
+| **~1795 (confirm)** | Death + recorded lie. Was 1797; keeping that date would mean ~4 years       | VIII            |
 
 
-Act III.3 gala line = **intent**, not same-week timing. Gala lands when Lé Identifique exists.
+Auguste is an infant throughout (IV.II → VII).
 
 ---
 
@@ -41,10 +48,9 @@ Act III.3 gala line = **intent**, not same-week timing. Gala lands when Lé Iden
 
 ## Writing queue
 
-1. **Act IV Scene II** — Gentile security detail; overhear Lé Identifique / safemaker; Shigenobu taken (closing beat)
-2. **Acts V–VI** — Long Season → Sae → desert / angel / Shigenobu reunion
-3. **Act VII** — merge [Le_Identifique_Scenes.md](Le_Identifique_Scenes.md) into main script after IV.II–VI
-4. **Act VIII** — ~2yr skip; death (Miria + Makoto); frame collapse (Tetsuya framed)
+1. **Acts V.II–VI** — Sae → desert / angel / Shigenobu reunion
+2. **Act VII** — merge [Le_Identifique_Scenes.md](Le_Identifique_Scenes.md) into main script after V–VI
+3. **Act VIII** — ~2yr skip; death (Miria + Makoto); frame collapse (Tetsuya framed)
 
 ---
 
@@ -59,23 +65,23 @@ Act III.3 gala line = **intent**, not same-week timing. Gala lands when Lé Iden
 | Black eyes / pools of black                               | Act 0.1                        | Act VI.2; Act VII.4                                             |
 | Officials suppress inquiry                                | Act 0.1                        | Act VIII.2                                                      |
 | Takahito permits speech                                   | Act 0.1                        | Act VIII.2                                                      |
-| “What blockade?”                                          | Act 0.1                        | Act VIII.2                                                      |
+| “What blockade?”                                          | Act 0.1                        | Act V.I (chart); Act VIII.2                                     |
 | Hidetada VO: single artifact, blockade, lieutenants       | Act 0.2                        | Act VII.5; Act 0 bookend                                        |
-| Maseru About Face refusal                                 | Act 0.2                        | Character arc                                                   |
+| Maseru About Face refusal                                 | Act 0.2                        | Act IV.III (he turns); character arc                                                   |
 | “Sae…”                                                    | Act 0.2                        | Act II.2; Act III.1; Act V.II; Act VII.3                        |
-| Perma-Ice / 120lb quota                                   | Act I.1, I.3                   | Act II.3; Act III; Act III.3; Act IV.I (278lbs VO)              |
+| Perma-Ice / 120lb quota                                   | Act I.1, I.3                   | Act II.3; Act III; Act IV.I (278lbs VO); Act IV.II              |
 | Atamoro → charter → expedition                            | Act I.2–II.4                   | Act III; Act IV.I (bandages / welcome)                          |
 | Galash / “The Sum”                                        | Act II.2                       | Act III.1–2                                                     |
-| Shigenobu: plating → safemaker                            | Act II.4                       | Act III.2; Act IV.I (armor sketches); **Act IV.II**; Act VI.III |
+| Shigenobu: plating → safemaker                            | Act II.4                       | Act III.2; Act IV.I (armor sketches); **Act IV.III**; Act VI.III |
 | Makoto + Tetsuya (childhood only)                         | Act II.I                       | Act VIII.I (Shaman reveal)                                      |
 | Miria → betrayal (truth)                                  | Act I–II.I; Act IV.I (dresses) | Act VIII.I                                                      |
 | Makoto blackmails Miria; frames Tetsuya                   | Act VIII.I–II                  | Main series (Rikio’s false belief)                              |
 | Daughter: cover + flash                                   | Act I.4; Act II.I              | Act V.II; Act VII.2–3                                           |
 | Expedition casualties (Daichi dead; Genji/Atamoro maimed) | Act III.2                      | Act IV.I (hallucination; farm; bandages)                        |
-| 127lbs → elite consumption                                | Act III.2–3                    | Act IV.I (officials); Act VII.I                                 |
-| Blanc ↔ Ketsuteru meeting ordered                         | Act III.3                      | Act IV.II; Act V.I; Act VII                                     |
-| Gentile / Juste / Fontaine on-page                        | Act IV.I                       | Act IV.II (Gentile detail); Act 0 officials echo                |
-| Security detail reward letter burned                      | Act IV.I                       | Act IV.II; Act V.I                                              |
+| 127lbs → elite consumption                                | Act III.2; Act IV.II           | Act IV.I (officials); Act VII.I                                 |
+| Blanc ↔ Ketsuteru meeting ordered                         | Act IV.II                      | Act IV.III; Act V.I; Act VII                                     |
+| Gentile / Juste / Fontaine on-page                        | Act IV.I                       | Act IV.III (Gentile detail); Act 0 officials echo                |
+| Security detail reward letter burned                      | Act IV.I                       | Act IV.III; Act V.I                                              |
 | Manual override in safe (forced by Sans)                  | Act VII.1–2 (scenes)           | Act 0.1; Act VI.III                                             |
 | Crown of Crowns = single “artifact”                       | Act VII.4–5 (scenes)           | Act 0.1–0.2; Act VI.III                                         |
 | Giga Kaihō / Mubō Dōchō                                   | Act VII.4 (scenes)             | Act 0.1                                                         |
@@ -156,7 +162,7 @@ Cold exhaustion. Maseru becomes participant.
 ### Scene I — Monastery Approach ✅
 
 - Stairs; daughter flash (capital window)
-- Nitahnia is home; adopted at 19; **Makoto/Tetsuya** childhood flash (brotherhood only — sole Makoto seed before Act VIII)
+- Nitahnia is home; adopted as a baby, learned his origins at 19; **Makoto/Tetsuya** childhood flash (brotherhood only — sole Makoto seed before Act VIII)
 - “I'll kill you” if daughter exposed; Miria covers gift lie; **parts at gate**
 
 
@@ -206,30 +212,20 @@ Economic violence becomes bodily horror.
 - Bear fight via sled plating; fourth frame: 47 lbs — **Total: 127 lbs**
 - [SMASHCUT]
 
-
-
-### Scene III — Blanc Receives the News ✅
-
-- Courier Koji searches Vide Manor → nursery; Blanc with infant **Auguste**
-- Report: expedition success, **127lbs**; “Well done, Sansamor”
-- Cooling for remainder of summer; **127lbs** dispersed across 4 Houses
-- Vide Manor requests **additional 50lbs** next season; **Gala** in the near future (intent — date slips to safe completion)
-- Blanc orders meeting with **Lieutenant Ketsuteru** — “another matter”
-
 ---
 
 
 
-## Act IV — THE ROT UNDERNEATH ⏳
+## Act IV — THE ROT UNDERNEATH ✅
 
-Disillusionment. Official praise vs. bodily cost. **Two scenes** — Scene I drafted; Scene II next. Shigenobu taken is a closing beat of II, not its own scene.
+Disillusionment. Official praise vs. bodily cost. **Three scenes**, in chronological order. Shigenobu taken is the closing beat of III, not its own scene.
 
 ### Scene I — Return / Praise & Ashes ✅
 
 - Maseru in 50th tent, forlorn; outside: Ketsuteru + occupying Lts + **Gentile, Juste, Fontaine**
 - Ketsuteru justifies *initiative*; **127lbs** lands; Gentile → retrieve Blanc, **Sans Plus**
 - Canvas hallucination: **Daichi** (laugh → bloodied → shoulder torn); *“The dogs...didn't even bark”*
-- Ketsuteru earnest thanks / flourishing salute / “good things coming”; debrief morning — Maseru dry **Sans Plus**
+- Ketsuteru earnest thanks / flourishing salute / “good things coming”; debrief tomorrow afternoon — Maseru dry **Sans Plus**
 - [SMASHCUT] **NEXT AFTERNOON** montage under Ketsuteru VO (reformation quotas → **278lbs** / two seasons / thanks to Kuramoto):
   - Maseru tills for **Genji** (hire joke)
   - Monastery: students; Atamoro bandages; artist pose (Atamoro’s bandaged hand)
@@ -241,32 +237,48 @@ Disillusionment. Official praise vs. bodily cost. **Two scenes** — Scene I dra
 
 
 
-### Scene II — Security Detail 🔲 **NEXT**
+### Scene II — Blanc Receives the News ✅
 
-- Detail under Gentile begins (payoff of IV.I letter)
-- Vide / Ketsuteru fallout from Act III.3 meeting (on- or off-page)
-- Maseru overhears: gala ice, **Lé Identifique** commission, safemaker requisition
-- Ketsuteru learns Shigenobu through Maseru (or through ice-crew intel)
-- Ideological break — ice bought blood; detail now secures elite comfort / the safe
-- **Closing beat:** Shigenobu collected — Maseru present or immediately complicit
+- Opens on wax/seal flame (blend from burning letter)
+- Courier Koji searches Vide Manor → nursery; Blanc with infant **Auguste**
+- Report: one expedition's unheard-of yield, **127lbs** from a single crew
+- Blanc learns it was **unsanctioned** — no one ordered it; a Lieutenant “took the initiative” (Ketsuteru's gamble). He smiles: “Well done, Sansamor”; “I imagine they had no choice”
+- **Motive:** the brazenness + proof that more ice is possible (“If they can do it once, they can do it again”) → the extra 50lbs, the Gala, and the Ketsuteru meeting
+- Cooling for remainder of summer; **127lbs** dispersed across 4 Houses
+- Vide Manor requests **additional 50lbs** at the top of next season (**~Feb 1793**); **Gala** in the near future (lands June 1793)
+- Blanc orders meeting with **Lieutenant Ketsuteru** — “another matter”
+
+
+
+### Scene III — Security Detail ✅
+
+- **~Oct–Nov 1792.** Escorted to Gentile's vessel; new marketplace; a third fewer locals
+- Maseru deflects credit for the Kermode kill → **gives up Shigenobu's name and trade by accident**
+- On the cabin door: overhears Blanc / Ketsuteru / Gentile — gala ice, **Lé Identifique**, “Find a Nitahnian”; hears Blanc but never sees him (first contact = gala)
+- Gentile: “should something happen to you?” — seed for forced **manual override**
+- Ketsuteru grateful; soft threat against the monastery
+- **Closing beat:** Shigenobu collected; “Then I asked myself if you would”; **“About face!” — Maseru turns** (inverts Act 0.2)
 
 ---
 
 
 
-## Act V — SAE 🔲
+## Act V — SAE ⏳
 
 Tender but doomed. **Months** pass in Scene I before deployment ends.
 
-### Scene I — The Long Season 🔲
+### Scene I — The Long Season ✅
 
-- Time skip: months on Gentile security detail; safe under construction; gala window firms
-- Optional: Atamoro’s later ruin / distance, Miria elsewhere, Lé Identifique rumors
-- No Makoto on-page
+- Month cards, **Nov 1792 → May 1793**; Gentile's letters to Shigenobu shrink the deadline (two years → autumn → June gala → end of May); the replies shrink too
+- **November:** Shigenobu shipped to Nitahnia; Gentile's chart of ships between Nitahnia and Galash — “Don't file it” (**blockade seed**); Maseru delivers Haru's collar sketch and has to tell Atamoro
+- **February:** 50lb expedition; Atamoro offers Maseru a place on the sled — “I'm on the detail”; Genji's field fenced
+- **March:** ice secured, everyone returns (Haru's collar held); **monastery taken over as ice storage**; Maseru guards the gate, Atamoro is turned away
+- **April:** “One further requirement” — **manual override seed** (Maseru is sent out before hearing it); **Miria on Ketsuteru's staff**, now says “restoration” sincerely
+- **May:** Gentile's praise; Maseru says “Sans Plus” without noticing; on the ship he can't remember Sae's height (three dresses)
 
 
 
-### Scene II — Home 🔲
+### Scene II — Home 🔲 **NEXT**
 
 - Final deployment ends; Maseru with Sae
 - Warm surface, emotional disconnect; she senses he’s already gone
@@ -317,6 +329,7 @@ Legacy prose retained for reference only. Continuity locked: **Sae**, **manual o
 
 ### Scene I — Gala Infiltration ✅ scenes
 
+- 🔲 **To add:** Maseru / Blanc handshake (VII.3 depends on it)
 - Servant livery; tray; elite Perma-Ice banter (“civilized them” / took artisans)
 - Blanc toasts **Lé Identifique** — “finest Nitahnian craftsmanship… we secured”
 - “Where is my boy? Little **Auguste**…”; Maseru slips servant corridor
@@ -326,6 +339,7 @@ Legacy prose retained for reference only. Continuity locked: **Sae**, **manual o
 
 ### Scene II — Descent & Parallel Setup ✅ scenes
 
+- **Geography:** manor sits on a cliffside; lower dungeons extend down the rear of the property (so a below-ground vault can have a window)
 - Vault stairs / lockpick; *How do you face your daughter…*; **Sae** child flash
 - Parallel: Blanc leaves party → nursery → scoops Auguste → study
 - Manual override **broken/bent** (matches Act 0); failsafe internal; Maseru’s horror
@@ -358,7 +372,7 @@ Legacy prose retained for reference only. Continuity locked: **Sae**, **manual o
 - **Crown of Crowns** in hand; window → roof → alley
 - Blanc fury: “No one can crack Lé Identifique!”
 - *As Maseru Kuramoto. The pirate.*
-- **Act ends:** infamy born — **~2 years** elapse before Act VIII (heist **Fall 1795** → death **1797**)
+- **Act ends:** infamy born — **~2 years** elapse before Act VIII (heist **June 1793** → death **~1795**, confirm)
 
 ---
 
@@ -370,7 +384,7 @@ Mythic tragedy. Second time skip. Bookend Act 0. **Order: Death → Frame Collap
 
 ### Scene I — Death 🔲
 
-- **~2 years** after heist (**1797**) — skip signaled (wanted posters, aging, legend, etc.)
+- **~2 years** after heist (**~1795**, confirm) — skip signaled (wanted posters, aging, legend, etc.)
 - Maseru as infamous pirate — not the alley wounded man
 - Miria returns; betrays under Makoto’s blackmail (Act I–IV.I seeds pay off)
 - **Makoto / Shaman revealed** — first on-page appearance; blackmail architect
@@ -401,13 +415,13 @@ Mythic tragedy. Second time skip. Bookend Act 0. **Order: Death → Frame Collap
 | 0    | 0.1, 0.2 | ✅                                                                 |
 | I    | I–IV     | ✅                                                                 |
 | II   | I–IV     | ✅                                                                 |
-| III  | I–III    | ✅                                                                 |
-| IV   | I        | ✅                                                                 |
-| IV   | II       | 🔲 **NEXT**                                                       |
-| V    | I–III    | 🔲                                                                |
+| III  | I–II     | ✅                                                                 |
+| IV   | I–III    | ✅                                                                 |
+| V    | I        | ✅                                                                 |
+| V    | II–III   | 🔲 **NEXT**                                                       |
 | VI   | I–III    | 🔲                                                                |
 | VII  | I–V      | ✅ [Le_Identifique_Scenes.md](Le_Identifique_Scenes.md) · 🔲 merge |
 | VIII | I–II     | 🔲                                                                |
 
 
-*Synced to* `放蕩の点火.md` *through Act IV Scene I. Act VII in* `Le_Identifique_Scenes.md` *(Crown of Crowns; manual override; Sae). Structure: Act 0 + I–VIII.*
+*Synced to* `放蕩の点火.md` *through Act V Scene I. Act VII in* `Le_Identifique_Scenes.md` *(Crown of Crowns; manual override; Sae). Structure: Act 0 + I–VIII.*
