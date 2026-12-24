@@ -20,7 +20,7 @@ Formal record: `Kuramoto Maseru` · Narrative: `Maseru Kuramoto`
 
 ## Timeline
 
-**Calendar lock:** Expedition = **Sept 1792**; desert bestowal = **~May 1793** (Act VI); Lé Identifique heist = **June 1793** (the gala). See `[SWBLR_Canon_Backstory.md](/Users/erreyonjs/Documents/SWBLR/SWBLR_Canon_Backstory.md)` §6.
+**Calendar lock:** Expedition = **Sept 1792**; desert bestowal = **~May 1793** (Act VI); Lé Identifique heist = **June 1793** (the gala); Maseru's death = **1797**. The Descent is the fixed point: all five Shards are bestowed at the same moment (~May 1793), on people who don't know the others exist. Other dates can move around it. See `[SWBLR_Canon_Backstory.md](/Users/erreyonjs/Documents/SWBLR/SWBLR_Canon_Backstory.md)` §6.
 
 **Prior presence:** Act 0.2 is a **return in force** after smaller deployments (“Last time, it was three ships”), not a first landing. Covers Maseru's multiple deployments, the 50th's two ice seasons, and “five years” in Act VII.
 
@@ -36,8 +36,8 @@ Formal record: `Kuramoto Maseru` · Narrative: `Maseru Kuramoto`
 | ~May 1793           | Maseru's moral collapse: home → leaves Sae → desert → **bestowal**          | V.II–III; VI    |
 | Late May 1793       | Safe finished (extra resources + brutal schedule explain the short build)   | V.I; VI.III     |
 | **June 1793**       | **Gala / heist**                                                            | VII             |
-| ~2 years            | Pirate infamy                                                               | VII.V → VIII.I  |
-| **~1795 (confirm)** | Death + recorded lie. Was 1797; keeping that date would mean ~4 years       | VIII            |
+| 1793 – 1797         | ~4 years of pirate infamy                                                   | VII.V → VIII.I  |
+| **1797**            | Death + recorded lie; Tetsuya framed, then executed by the Grand Rogelia    | VIII            |
 
 
 Auguste is an infant throughout (IV.II → VII).
@@ -50,7 +50,7 @@ Auguste is an infant throughout (IV.II → VII).
 
 1. **Acts V.II–VI** — Sae → desert / angel / Shigenobu reunion
 2. **Act VII** — merge [Le_Identifique_Scenes.md](Le_Identifique_Scenes.md) into main script after V–VI
-3. **Act VIII** — ~2yr skip; death (Miria + Makoto); frame collapse (Tetsuya framed)
+3. **Act VIII** — ~4yr skip; death (Miria + Makoto); frame collapse (Tetsuya framed, executed)
 
 ---
 
@@ -73,7 +73,10 @@ Auguste is an infant throughout (IV.II → VII).
 | Atamoro → charter → expedition                            | Act I.2–II.4                   | Act III; Act IV.I (bandages / welcome)                          |
 | Galash / “The Sum”                                        | Act II.2                       | Act III.1–2                                                     |
 | Shigenobu: plating → safemaker                            | Act II.4                       | Act III.2; Act IV.I (armor sketches); **Act IV.III**; Act VI.III |
-| Makoto + Tetsuya (childhood only)                         | Act II.I                       | Act VIII.I (Shaman reveal)                                      |
+| Makoto (childhood only)                                   | Act II.I                       | Act VIII.I (Shaman reveal)                                      |
+| Tetsuya: childhood, then same unit as Maseru until before 1788 | Act II.I                  | Act VIII.I–II (frame, execution)                                |
+| Tekimoro, Atamoro's student → founds the Jaci             | Act IV.I; Act V.I (monastery)  | Main series (tells Makoto about the Shards in prison)           |
+| Kuri tending Shigenobu; meets Maseru before the heist     | Act VI.III                     | Main series (“before he became a name”)                         |
 | Miria → betrayal (truth)                                  | Act I–II.I; Act IV.I (dresses) | Act VIII.I                                                      |
 | Makoto blackmails Miria; frames Tetsuya                   | Act VIII.I–II                  | Main series (Rikio’s false belief)                              |
 | Daughter: cover + flash                                   | Act I.4; Act II.I              | Act V.II; Act VII.2–3                                           |
@@ -85,7 +88,7 @@ Auguste is an infant throughout (IV.II → VII).
 | Manual override in safe (forced by Sans)                  | Act VII.1–2 (scenes)           | Act 0.1; Act VI.III                                             |
 | Crown of Crowns = single “artifact”                       | Act VII.4–5 (scenes)           | Act 0.1–0.2; Act VI.III                                         |
 | Giga Kaihō / Mubō Dōchō                                   | Act VII.4 (scenes)             | Act 0.1                                                         |
-| ~2 years infamous                                         | Act VII.V                      | Act VIII.I                                                      |
+| ~4 years infamous                                         | Act VII.V                      | Act VIII.I                                                      |
 
 
 ---
@@ -98,7 +101,7 @@ Cold. Controlled. Performative. Myth vs. truth; Takahito; institutional suppress
 
 ### Scene 0.1 — The Inquiry Hall ✅
 
-- Four officials; Captain Hidetada opposite Vide detail; King Takahito (隆仁 斎宮) enters
+- Four officials; Captain Hidetada opposite Vide detail; King Takahito (斎宮 隆仁) enters
 - Lé Identifique / Kuramoto Maseru; cooperation ruled out
 - Manual override **mechanism** damaged in transit from Nitahnia
 - Eyes “pools of black color”
@@ -163,6 +166,7 @@ Cold exhaustion. Maseru becomes participant.
 
 - Stairs; daughter flash (capital window)
 - Nitahnia is home; adopted as a baby, learned his origins at 19; **Makoto/Tetsuya** childhood flash (brotherhood only — sole Makoto seed before Act VIII)
+- Tetsuya and Maseru part on a dock after a few years in the same unit (explains Tetsuya's absence in 1792)
 - “I'll kill you” if daughter exposed; Miria covers gift lie; **parts at gate**
 
 
@@ -308,11 +312,13 @@ Sacred. Ambiguous. Surrender → power → purpose.
 ### Scene II — Angel Encounter 🔲
 
 - Shard bestowed; power after surrender; black-eyes seed pays forward
+- Same moment, worldwide: Moro, Ethan, Leon and Yenna are bestowed too. Maseru doesn't know
 
 
 
 ### Scene III — Shigenobu Reunion 🔲
 
+- **Kuri** is caring for Shigenobu; she and Maseru meet here, before the heist
 - Lé Identifique truth; **manual override** forced by Sans; **Crown of Crowns** pressure
 - Integrity failsafe (force destroys contents); override is the only outsider path
 - Infiltration plan, servant cover, intel — feeds Act VII
@@ -372,7 +378,7 @@ Legacy prose retained for reference only. Continuity locked: **Sae**, **manual o
 - **Crown of Crowns** in hand; window → roof → alley
 - Blanc fury: “No one can crack Lé Identifique!”
 - *As Maseru Kuramoto. The pirate.*
-- **Act ends:** infamy born — **~2 years** elapse before Act VIII (heist **June 1793** → death **~1795**, confirm)
+- **Act ends:** infamy born — **~4 years** elapse before Act VIII (heist **June 1793** → death **1797**)
 
 ---
 
@@ -384,7 +390,7 @@ Mythic tragedy. Second time skip. Bookend Act 0. **Order: Death → Frame Collap
 
 ### Scene I — Death 🔲
 
-- **~2 years** after heist (**~1795**, confirm) — skip signaled (wanted posters, aging, legend, etc.)
+- **~4 years** after heist (**1797**) — skip signaled (wanted posters, aging, legend, etc.)
 - Maseru as infamous pirate — not the alley wounded man
 - Miria returns; betrays under Makoto’s blackmail (Act I–IV.I seeds pay off)
 - **Makoto / Shaman revealed** — first on-page appearance; blackmail architect
@@ -397,6 +403,7 @@ Mythic tragedy. Second time skip. Bookend Act 0. **Order: Death → Frame Collap
 
 - Officials finalize record (parallel Act 0.1)
 - **Tetsuya framed** as killer — Miria absent from official story
+- **The Grand Rogelia executes Tetsuya** for it (Ch. 1: “the Grand Rogelia handled the rest!”)
 - Maseru fixed as criminal / traitor / pirate in history
 - Diegetic seed for main-series false belief (Rikio: *“him grunt betray him”* — public lie, not Miria named)
 - Visual callbacks: Sae, Galash suffering, Angel vs. narration
